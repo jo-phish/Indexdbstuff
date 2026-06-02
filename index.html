@@ -1,1 +1,42 @@
-"" 
+﻿<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+       <link href="https://unpkg.com/bootstrap@5.3.8/dist/css/bootstrap.css" rel="stylesheet">
+       <link href="https://unpkg.com/tabulator-tables@6.4.0/dist/css/tabulator_bootstrap5.css" rel="stylesheet">
+       <link href="css/fixes.css" rel="stylesheet">
+    <title>IndexedDB Testing</title>
+</head>
+<body data-bs-theme="dark">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">IndexedDB Testing</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="table-dark table-bordered table-sm" id="findings-table" style="margin: 10px;"></div>
+    </main>
+    <footer class="bg-body text-center text-lg-start d-flex justify-content-center align-items-center">
+        <div class="btn btn-secondary" id="loaddir-btn">
+            Load Data From File 
+        </div>
+        <div class="text-center p-3">
+            © 2024 IndexedDB Testing
+        </div>
+    </footer>
+    <script src="Data/data.js"></script>
+    <script src="Data/bigdata.js"></script>
+    <script src="https://unpkg.com/jsstore@4.9.0/dist/jsstore.js"></script>
+    <script src="https://unpkg.com/jsstore@4.9.0/dist/jsstore.worker.js"></script>
+    <script src="https://unpkg.com/tabulator-tables@6.4.0/dist/js/tabulator.js"></script>
+    <script src="js/fileimport.js"></script>
+    <script src="js/db.js"></script>
+    <script src="js/app.js" defer></script>
+</body>
+</html>
