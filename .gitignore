@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/test.js
+/Data/bigdata.js
+/Data/data.js
+/gitleakreport.zip
+/Data/data.json
+/Data/bigdata.json
+/Data/DataSub/bigdata.json
